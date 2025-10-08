@@ -30,3 +30,24 @@ console.log('### --------------------------------- ###')
 console.log('4. Júlia é mais alta que Ana. Ana é mais baixa que Bruno. Qual dos três é o mais alto?')
 console.log('R: Júlia é a mais alta dos três. Mais alta que Ana (mais letras e mais a frente no alfabeto) e mais alta que Bruno (Mesma quantidade de letras, porém contém caracter especial e está mais a frende do no alfabeto)')
 console.log('### --------------------------------- ###')
+
+//5. Em uma sala, há 2 pais e 2 filhos. Qual o número mínimo de pessoas na sala?
+console.log('5. Em uma sala, há 2 pais e 2 filhos. Qual o número mínimo de pessoas na sala?')
+console.log('R: Há no mínimo 2 pessoas, pois os pais também podem ser considerado filhos de seus pais.')
+console.log('### --------------------------------- ###')
+
+//6
+
+
+//7. Você tem 50 moedas de 1 real e 50 moedas de 50 centavos. No total, quanto você tem?
+console.log('7. Você tem 50 moedas de 1 real e 50 moedas de 50 centavos. No total, quanto você tem?')
+let real = 50
+let centavos = 50/2
+let total = real + centavos
+console.log('R: A quantia total em reais é: ' + total + ' reais')
+console.log('### --------------------------------- ###')
+
+//8. Uma torneira pinga 1 gota a cada segundo. Quantas gotas ela pingará em 1 minuto?
+console.log('8. Uma torneira pinga 1 gota a cada segundo. Quantas gotas ela pingará em 1 minuto?')
+console.log('R: Ela pingará 60 gotas em 1 minuto.')
+console.log('### --------------------------------- ###')
